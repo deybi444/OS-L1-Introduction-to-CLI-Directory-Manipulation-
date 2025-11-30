@@ -1,0 +1,110 @@
+Microsoft Windows [Version 10.0.26100.4946]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Eddielyn>cd downloads
+
+C:\Users\Eddielyn\Downloads>mkdir OS-L1
+
+C:\Users\Eddielyn\Downloads>cd OS-L1
+
+C:\Users\Eddielyn\Downloads\OS-L1>mkdir "Operating Systems" networks "Software Engineering"
+
+C:\Users\Eddielyn\Downloads\OS-L1>cd Operating Systems
+
+C:\Users\Eddielyn\Downloads\OS-L1\Operating Systems>mkdir "Topics" "Students" "Instructor"
+
+C:\Users\Eddielyn\Downloads\OS-L1\Operating Systems>cd..
+
+C:\Users\Eddielyn\Downloads\OS-L1>xcopy "Operating Systems\Instructor\" "Networks\Instructor\" /E /I
+0 File(s) copied
+
+C:\Users\Eddielyn\Downloads\OS-L1>xcopy "Operating Systems\Students\" "Networks\Students\" /E /I
+0 File(s) copied
+
+C:\Users\Eddielyn\Downloads\OS-L1>xcopy "Operating Systems\Topics\" "Networks\Topics\" /E /I
+0 File(s) copied
+
+C:\Users\Eddielyn\Downloads\OS-L1>xcopy "Operating Systems\Instructor\" "Software Engineering\Instructor\" /E /I
+0 File(s) copied
+
+C:\Users\Eddielyn\Downloads\OS-L1>xcopy "Operating Systems\Students\" "Software Engineering\Students\" /E /I
+0 File(s) copied
+
+C:\Users\Eddielyn\Downloads\OS-L1>xcopy "Operating Systems\Topics\" "Software Engineering\Topics\" /E /I
+0 File(s) copied
+
+C:\Users\Eddielyn\Downloads\OS-L1>cd Operating Systems\Topics
+
+C:\Users\Eddielyn\Downloads\OS-L1\Operating Systems\Topics>xcopy "ch1" "ch2" "ch3" "ch4" "ch5"
+Invalid number of parameters
+
+C:\Users\Eddielyn\Downloads\OS-L1\Operating Systems\Topics>mkdir "ch1" "ch2" "ch3" "ch4" "ch5"
+
+C:\Users\Eddielyn\Downloads\OS-L1\Operating Systems\Topics>cd..
+
+C:\Users\Eddielyn\Downloads\OS-L1\Operating Systems>cd..
+
+C:\Users\Eddielyn\Downloads\OS-L1>cd Networks\Topics
+
+C:\Users\Eddielyn\Downloads\OS-L1\networks\Topics>mkdir "ch1" "ch2" "ch3" "ch4" "ch5"
+
+C:\Users\Eddielyn\Downloads\OS-L1\networks\Topics>cd..
+
+C:\Users\Eddielyn\Downloads\OS-L1\networks>cd..
+
+C:\Users\Eddielyn\Downloads\OS-L1>cd Software Engineering\Topics
+
+C:\Users\Eddielyn\Downloads\OS-L1\Software Engineering\Topics>mkdir "ch1" "ch2" "ch3" "ch4" "ch5"
+
+C:\Users\Eddielyn\Downloads\OS-L1\Software Engineering\Topics>cd..
+
+C:\Users\Eddielyn\Downloads\OS-L1\Software Engineering>cd..
+
+C:\Users\Eddielyn\Downloads\OS-L1>cd Operating Systems\Students
+
+C:\Users\Eddielyn\Downloads\OS-L1\Operating Systems\Students>mkdir "Allysa" "Avril" "Aeron" "Joshua" "Hilary" "Angelo Reo" "Glenda" "Kiko" "Leon"
+
+C:\Users\Eddielyn\Downloads\OS-L1\Operating Systems\Students>cd..
+
+C:\Users\Eddielyn\Downloads\OS-L1\Operating Systems>cd..
+
+C:\Users\Eddielyn\Downloads\OS-L1>move "Operating Systems\Students\Avril" "Networks\Students"
+        1 dir(s) moved.
+
+C:\Users\Eddielyn\Downloads\OS-L1>move "Operating Systems\Students\Kiko" "Networks\Students"
+        1 dir(s) moved.
+
+C:\Users\Eddielyn\Downloads\OS-L1>move "Operating Systems\Students\Leon" "Networks\Students"
+        1 dir(s) moved.
+
+C:\Users\Eddielyn\Downloads\OS-L1>move "Operating Systems\Students\Aeron" "Software Engineering\Students"
+        1 dir(s) moved.
+
+C:\Users\Eddielyn\Downloads\OS-L1>move "Operating Systems\Students\Hilary" "Software Engineering\Students"
+        1 dir(s) moved.
+
+C:\Users\Eddielyn\Downloads\OS-L1>move "Operating Systems\Students\Angelo Reo" "Software Engineering\Students"
+        1 dir(s) moved.
+
+C:\Users\Eddielyn\Downloads\OS-L1>cd "Operating Systems"\Instructor
+
+C:\Users\Eddielyn\Downloads\OS-L1\Operating Systems\Instructor>mkdir "CO Pascua
+
+C:\Users\Eddielyn\Downloads\OS-L1\Operating Systems\Instructor>cd..
+
+C:\Users\Eddielyn\Downloads\OS-L1\Operating Systems>cd..
+
+C:\Users\Eddielyn\Downloads\OS-L1>xcopy "Operating Systems\Instructor\CO Pascua" "Software Engineering\Instructor\CO Pascua" /E /I
+0 File(s) copied
+
+C:\Users\Eddielyn\Downloads\OS-L1>xcopy "Operating Systems\Instructor\CO Pascua" "Networks\Instructor\CO Pascua" /E /I
+0 File(s) copied
+
+C:\Users\Eddielyn\Downloads\OS-L1>ren "Networks\Instructors\CO Pascua" "RPH Cabatic"
+The system cannot find the file specified.
+
+C:\Users\Eddielyn\Downloads\OS-L1>ren "Networks\Instructor\CO Pascua" "RPH Cabatic"
+
+C:\Users\Eddielyn\Downloads\OS-L1>ren "Software Engineering\Instructor\CO Pascua" "HE Valdez"
+
+C:\Users\Eddielyn\Downloads\OS-L1>
